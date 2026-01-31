@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "CUST001",
+    "first_name": "John",
+    "last_name": "Doe",
+    "email": "john.doe@example.com",
+    "phone": "555-0101",
+    "address": "123 Maple St, Springfield",
+    "date_of_birth": "1985-05-15",
+    "account_balance": 1500.50,
+    "created_at": "2023-01-10T10:00:00Z"
+  },
+  {
+    "customer_id": "CUST002",
+    "first_name": "Jane",
+    "last_name": "Smith",
+    "email": "jane.smith@example.com",
+    "phone": "555-0102",
+    "address": "456 Oak Ave, Metropolis",
+    "date_of_birth": "1990-08-22",
+    "account_balance": 2750.00,
+    "created_at": "2023-01-11T11:30:00Z"
+  },
+  {
+    "customer_id": "CUST003",
+    "first_name": "Alice",
+    "last_name": "Johnson",
+    "email": "alice.j@example.com",
+    "phone": "555-0103",
+    "address": "789 Pine Rd, Gotham",
+    "date_of_birth": "1982-11-30",
+    "account_balance": 500.25,
+    "created_at": "2023-01-12T09:15:00Z"
+  },
+  {
+    "customer_id": "CUST004",
+    "first_name": "Bob",
+    "last_name": "Brown",
+    "email": "bob.brown@example.com",
+    "phone": "555-0104",
+    "address": "321 Birch Ln, Star City",
+    "date_of_birth": "1975-03-12",
+    "account_balance": 12340.00,
+    "created_at": "2023-01-13T14:45:00Z"
+  },
+  {
+    "customer_id": "CUST005",
+    "first_name": "Charlie",
+    "last_name": "Davis",
+    "email": "charlie.d@example.com",
+    "phone": "555-0105",
+    "address": "654 Elm St, Central City",
+    "date_of_birth": "1995-12-05",
+    "account_balance": 890.75,
+    "created_at": "2023-01-14T16:20:00Z"
+  },
+  {
+    "customer_id": "CUST006",
+    "first_name": "David",
+    "last_name": "Wilson",
+    "email": "david.w@example.com",
+    "phone": "555-0106",
+    "address": "987 Cedar Dr, Coast City",
+    "date_of_birth": "1988-07-19",
+    "account_balance": 4500.00,
+    "created_at": "2023-01-15T08:00:00Z"
+  },
+  {
+    "customer_id": "CUST007",
+    "first_name": "Eve",
+    "last_name": "Miller",
+    "email": "eve.miller@example.com",
+    "phone": "555-0107",
+    "address": "159 Walnut St, Bludhaven",
+    "date_of_birth": "1992-04-03",
+    "account_balance": 3100.40,
+    "created_at": "2023-01-16T12:10:00Z"
+  },
+  {
+    "customer_id": "CUST008",
+    "first_name": "Frank",
+    "last_name": "Moore",
+    "email": "frank.m@example.com",
+    "phone": "555-0108",
+    "address": "753 Ash Ct, Fawcett City",
+    "date_of_birth": "1980-01-25",
+    "account_balance": 120.00,
+    "created_at": "2023-01-17T15:55:00Z"
+  },
+  {
+    "customer_id": "CUST009",
+    "first_name": "Grace",
+    "last_name": "Taylor",
+    "email": "grace.t@example.com",
+    "phone": "555-0109",
+    "address": "852 Willow Way, Keystone City",
+    "date_of_birth": "1987-09-14",
+    "account_balance": 9800.00,
+    "created_at": "2023-01-18T10:40:00Z"
+  },
+  {
+    "customer_id": "CUST010",
+    "first_name": "Hank",
+    "last_name": "Anderson",
+    "email": "hank.a@example.com",
+    "phone": "555-0110",
+    "address": "456 Poplar Blvd, Midway City",
+    "date_of_birth": "1978-06-30",
+    "account_balance": 560.50,
+    "created_at": "2023-01-19T17:30:00Z"
+  },
+  {
+    "customer_id": "CUST011",
+    "first_name": "Ivy",
+    "last_name": "Thomas",
+    "email": "ivy.t@example.com",
+    "phone": "555-0111",
+    "address": "123 Sycamore Dr, Hub City",
+    "date_of_birth": "1993-02-11",
+    "account_balance": 2200.00,
+    "created_at": "2023-01-20T09:00:00Z"
+  },
+  {
+    "customer_id": "CUST012",
+    "first_name": "Jack",
+    "last_name": "Jackson",
+    "email": "jack.j@example.com",
+    "phone": "555-0112",
+    "address": "789 Beech St, National City",
+    "date_of_birth": "1984-10-05",
+    "account_balance": 7400.20,
+    "created_at": "2023-01-21T11:20:00Z"
+  },
+  {
+    "customer_id": "CUST013",
+    "first_name": "Kelly",
+    "last_name": "White",
+    "email": "kelly.w@example.com",
+    "phone": "555-0113",
+    "address": "321 Dogwood Ln, Freeland",
+    "date_of_birth": "1991-03-27",
+    "account_balance": 430.00,
+    "created_at": "2023-01-22T14:15:00Z"
+  },
+  {
+    "customer_id": "CUST014",
+    "first_name": "Liam",
+    "last_name": "Harris",
+    "email": "liam.h@example.com",
+    "phone": "555-0114",
+    "address": "654 Spruce Rd, Dakota City",
+    "date_of_birth": "1986-12-18",
+    "account_balance": 11000.00,
+    "created_at": "2023-01-23T16:50:00Z"
+  },
+  {
+    "customer_id": "CUST015",
+    "first_name": "Mia",
+    "last_name": "Martin",
+    "email": "mia.m@example.com",
+    "phone": "555-0115",
+    "address": "987 Hemlock Dr, Ivy Town",
+    "date_of_birth": "1994-05-09",
+    "account_balance": 250.75,
+    "created_at": "2023-01-24T08:45:00Z"
+  },
+  {
+    "customer_id": "CUST016",
+    "first_name": "Noah",
+    "last_name": "Thompson",
+    "email": "noah.t@example.com",
+    "phone": "555-0116",
+    "address": "159 Juniper St, Happy Harbor",
+    "date_of_birth": "1983-08-21",
+    "account_balance": 6700.00,
+    "created_at": "2023-01-25T13:10:00Z"
+  },
+  {
+    "customer_id": "CUST017",
+    "first_name": "Olivia",
+    "last_name": "Garcia",
+    "email": "olivia.g@example.com",
+    "phone": "555-0117",
+    "address": "753 Cypress Ave, Opal City",
+    "date_of_birth": "1989-11-14",
+    "account_balance": 3400.50,
+    "created_at": "2023-01-26T15:35:00Z"
+  },
+  {
+    "customer_id": "CUST018",
+    "first_name": "Peter",
+    "last_name": "Martinez",
+    "email": "peter.m@example.com",
+    "phone": "555-0118",
+    "address": "852 Redwood Dr, Portsmouth",
+    "date_of_birth": "1977-01-02",
+    "account_balance": 150.00,
+    "created_at": "2023-01-27T10:05:00Z"
+  },
+  {
+    "customer_id": "CUST019",
+    "first_name": "Quinn",
+    "last_name": "Robinson",
+    "email": "quinn.r@example.com",
+    "phone": "555-0119",
+    "address": "456 Alder St, Smallville",
+    "date_of_birth": "1996-07-28",
+    "account_balance": 920.00,
+    "created_at": "2023-01-28T12:20:00Z"
+  },
+  {
+    "customer_id": "CUST020",
+    "first_name": "Rose",
+    "last_name": "Clark",
+    "email": "rose.c@example.com",
+    "phone": "555-0120",
+    "address": "123 Magnolia Ln, River City",
+    "date_of_birth": "1981-04-12",
+    "account_balance": 12500.00,
+    "created_at": "2023-01-29T14:40:00Z"
+  }
+]
